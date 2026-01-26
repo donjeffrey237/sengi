@@ -1,0 +1,16 @@
+.hero {
+            background: linear-gradient(to right, #0d6efd, #0a58ca);
+            color: white;
+            padding: 100px 0;
+        }
+
+        .cta-section {
+            background-color: #f8f9fa;
+            padding: 60px 0;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+        }
